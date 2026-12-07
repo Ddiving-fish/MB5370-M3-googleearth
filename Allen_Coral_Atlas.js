@@ -1,3 +1,57 @@
+//import (10 entires)
+type: Feature
+id: 0
+geometry: Point (151.91, -23.44)
+properties: Object (1 property)
+station: HeronIsland
+type: Feature
+id: 0
+geometry: Point (148.96, -20.35)
+properties: Object (1 property)
+station: HamiltonIsland
+type: Feature
+id: 0
+geometry: Point (145.45, -14.67)
+properties: Object (1 property)
+station: LizardIsland
+type: Feature
+id: 0
+geometry: Point (148.82, -20.25)
+properties: Object (1 property)
+station: DaydreamIsland
+type: Feature
+id: 0
+geometry: Point (146.50, -18.63)
+properties: Object (1 property)
+station: OrpheusIsland
+type: Feature
+id: 0
+geometry: Point (-149.78, -17.47)
+properties: Object (1 property)
+station: Moorea
+type: Feature
+id: 0
+geometry: Point (-68.97, 12.12)
+properties: Object (1 property)
+station: CaracaoIsland
+type: Feature
+id: 0
+geometry: Point (127.87, 26.64)
+properties: Object (1 property)
+station: SesokoIsland
+type: Feature
+id: 0
+geometry: Point (109.47, 18.21)
+properties: Object (1 property)
+station: Sanya
+type: Feature
+id: 0
+geometry: Point (-88.08, 16.80)
+properties: Object (1 property)
+station: CarrieBowCay
+
+
+//start of code
 // Global Variables
 var distance = 800 // metres we are allowed to snorkel from the station
 
